@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+table th,
+table td {
+    border: 2px solid #ecf0f1;
+    padding: 12px;
+    text-align: center;
+    color: #fff;
+}
+
+.title {
+    font-weight: 700;
+    color: #557a9f;
+    letter-spacing: 20px;
+    text-transform: uppercase;
+}
